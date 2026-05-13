@@ -1,0 +1,16 @@
+{
+  "name": "NemoClaw-live-enqueue-test-frontend",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Frontend dashboard for Live Enqueue Test",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node runtime-server.mjs",
+    "build": "echo build not configured",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@robo-jedi-pl/agritwin-shared": "github:RoboJediPL/NemoClaw-live-enqueue-test-shared#main"
+  },
+  "devDependencies": {}
+}
